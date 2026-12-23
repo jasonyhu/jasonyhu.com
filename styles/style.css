@@ -1,0 +1,55 @@
+@keyframes bounce {
+    0% {
+    transform: translateY(0);
+    }
+    100% {
+    transform: translateY(20px);
+    }
+}
+
+body {
+    background-color: black;
+    color: white
+}
+#tree {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    animation: bounce 1s infinite alternate;
+    animation-play-state: paused;
+}
+
+.menu ul {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.menu ul li {
+    border-right: 1px solid #ffffff;
+}
+
+.menu ul li:last-child {
+    border-right: none;
+}
+
+.menu ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.menu ul li a:hover {
+    background-color: #808080;
+}
+
+.menu ul li a.active {
+    background-color: #ffffff;
+}
